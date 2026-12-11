@@ -20,6 +20,12 @@ services:
     networks:
       - polyglot-network
 
+  go-api-2:
+    build: ./go-api
+    container_name: project3-go-api-2
+    networks:
+      - polyglot-network
+
   nginx:
     build: ./nginx
     container_name: project3-nginx
@@ -29,6 +35,7 @@ services:
       - frontend
       - dotnet-api
       - go-api
+      - go-api-2
     networks:
       - polyglot-network
 
